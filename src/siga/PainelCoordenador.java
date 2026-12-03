@@ -6,6 +6,10 @@ package siga;
  */
 public class PainelCoordenador implements Painel {
 
+    /**
+     * Imprime no console o título do painel e as três opções do perfil
+     * COORDENADOR(Turmas do curso, Relatórios de desempenho e Gestão de professores).
+     */
     @Override
     public void montar() {
         System.out.println("=== Painel do Coordenador ===");

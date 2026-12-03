@@ -6,6 +6,10 @@ package siga;
  */
 public class PainelAluno implements Painel {
 
+    /**
+     * Imprime no console o título do painel e as três opções do perfil
+     * ALUNO(Minhas disciplinas, Notas e frequência e Histórico escolar).
+     */
     @Override
     public void montar() {
         System.out.println("=== Painel do Aluno ===");
